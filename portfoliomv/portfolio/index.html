@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>МВ — Марія-Вікторія · UX/UI Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo">
+        <span class="logo__initials">МВ</span>
+        <span class="logo__name">Марія-Вікторія</span>
+      </a>
+      <nav class="nav">
+        <a href="#about" class="nav__link">About</a>
+        <a href="#cases" class="nav__link">Cases</a>
+        <a href="#contact" class="nav__link">Contact</a>
+      </nav>
+      <button class="burger" aria-label="Меню">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="hero__eyebrow">Junior UX/UI Designer · Kyiv</p>
+        <h1 class="hero__title">
+          <span class="hero__initials">МВ</span>
+        </h1>
+        <p class="hero__subtitle">Марія-Вікторія</p>
+        <p class="hero__desc">
+          Проектую зрозумілі інтерфейси з фокусом на потреби користувача.<br>
+          Психологічна освіта + UX-підхід — розумію людей, а не лише пікселі.
+        </p>
+        <div class="hero__actions">
+          <a href="#cases" class="btn btn--primary">Переглянути роботи</a>
+          <a href="#contact" class="btn btn--ghost">Зв'язатися</a>
+        </div>
+      </div>
+      <div class="hero__photo">
+        <img src="images/photo.jpg" alt="Марія-Вікторія, UX/UI Designer" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__label">About</div>
+      <div class="about__content">
+        <h2 class="about__title">Дизайн — це про людей,<br>а не про красиві картинки</h2>
+        <p class="about__text">
+          Маю дві вищі освіти з психології — практичну і клінічну. Це дає мені інструмент який рідко є у дизайнерів: глибоке розуміння того, чому люди роблять те що роблять. Персони, user flow, дослідження — це не формальність, це основа кожного мого рішення.
+        </p>
+        <p class="about__text">
+          Навчаюсь у школі КАМА, активно розвиваюсь у напрямку product design. Шукаю команду де можна рости, отримувати фідбек і робити продукти які реально допомагають людям.
+        </p>
+        <div class="skills">
+          <span class="skill">UX Research</span>
+          <span class="skill">Wireframing</span>
+          <span class="skill">Prototyping</span>
+          <span class="skill">Auto Layout</span>
+          <span class="skill">E-commerce</span>
+          <span class="skill">Design Systems</span>
+          <span class="skill">AI Assisted Design</span>
+          <span class="skill">User Research</span>
+          <span class="skill">User Flow</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section class="cases" id="cases">
+    <div class="container">
+      <div class="section-header">
+        <div class="about__label">Cases</div>
+        <h2 class="section-title">Навчальні проекти</h2>
+      </div>
+      <div class="cases__grid">
+
+        <a href="cases/odesa.html" class="case-card">
+          <div class="case-card__cover case-card__cover--odesa">
+            <div class="case-card__number">01</div>
+            <div class="case-card__img-wrap">
+              <img src="images/case-odesa.png" alt="Тур Одещиною" />
+            </div>
+          </div>
+          <div class="case-card__info">
+            <div class="case-card__tags">
+              <span class="tag">Web</span>
+              <span class="tag">UX/UI</span>
+            </div>
+            <h3 class="case-card__title">Тур Одещиною</h3>
+            <p class="case-card__desc">Сайт туристичного туру — перший проект, де я вчилась відчувати дизайн</p>
+            <span class="case-card__link">Дивитись кейс →</span>
+          </div>
+        </a>
+
+        <a href="cases/ceramics.html" class="case-card">
+          <div class="case-card__cover case-card__cover--ceramics">
+            <div class="case-card__number">02</div>
+            <div class="case-card__img-wrap">
+              <img src="images/case-ceramics.png" alt="Інтернет-магазин кераміки" />
+            </div>
+          </div>
+          <div class="case-card__info">
+            <div class="case-card__tags">
+              <span class="tag">E-commerce</span>
+              <span class="tag">Design System</span>
+              <span class="tag">UX Research</span>
+            </div>
+            <h3 class="case-card__title">Інтернет-магазин кераміки</h3>
+            <p class="case-card__desc">Повноцінна робота з дизайн-системою, прототипами, user flow і персонами</p>
+            <span class="case-card__link">Дивитись кейс →</span>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div class="about__label">Contact</div>
+      <h2 class="contact__title">Відкрита до нових можливостей</h2>
+      <p class="contact__desc">Шукаю першу позицію Junior UX/UI Designer.<br>Готова до стажування, проектної роботи або повної зайнятості.</p>
+      <div class="contact__links">
+        <a href="mailto:your@email.com" class="contact__link">
+          <span>Email</span>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="https://linkedin.com" target="_blank" class="contact__link">
+          <span>LinkedIn</span>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="https://behance.net" target="_blank" class="contact__link">
+          <span>Behance</span>
+          <span class="arrow">↗</span>
+        </a>
+        <a href="https://t.me/username" target="_blank" class="contact__link">
+          <span>Telegram</span>
+          <span class="arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2026 Марія-Вікторія</span>
+      <span>Designed & built with care</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
